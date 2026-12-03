@@ -1,0 +1,65 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 300px;
+}
+
+h1 {
+    font-size: 1.2rem;
+    color: #2d3436;
+}
+
+#question {
+    font-size: 2rem;
+    margin: 20px 0;
+    color: #0984e3;
+    font-weight: bold;
+}
+
+input {
+    width: 80%;
+    padding: 10px;
+    font-size: 1.2rem;
+    border: 2px solid #dfe6e9;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #00b894;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #00cec9;
+}
+
+#result {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#score {
+    margin-top: 20px;
+    color: #636e72;
+}
